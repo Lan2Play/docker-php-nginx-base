@@ -9,7 +9,7 @@
 
 docker buildx is require to build multiple archs
 
-```docker buildx build --platform linux/amd64,linux/arm/v7 --no-cache --push -t lan2play/php-nginx-base:latest .```
+```docker buildx build --platform linux/amd64,linux/arm/v7 --no-cache --push -t lan2play/php-nginx-base:latest -t lan2play/php-nginx-base:php8.5 -t lan2play/php-nginx-base:v6 .```
 
 # Credits
 
